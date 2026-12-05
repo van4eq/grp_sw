@@ -124,6 +124,7 @@ padding-bottom:calc(var(--indent) * 1.75);
 
 .item img{
 width:100%;
+aspect-ratio:1;
 border-radius:calc(var(--closeDiameter) / 2);
 background:#fff;
 }
