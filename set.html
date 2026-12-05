@@ -160,7 +160,7 @@ $.get('https://van4eq.github.io/grp_sw/'+(url.get('src')??'select')+'?'+Date.now
 								category.match(/vitamama|essential|daily|health|новомин|renaissance|эпам/i)?'supplements':
 								category.match(/фиточая/i)?'tea':
 								category.match(/парфюм|perfum|аромат|aroma|роза|чайные|1996|Счастливые моменты/i)?'perfumes':
-								category.match(/experalta/i)?'cosmetics':
+								category.match(/experalta|CHRONOLONG/i)?'cosmetics':
 								category.match(/fitness|keforma/i)?'sport':
 								'other';
 							$('#'+section).append('<div class="category" category-name="'+category+'">'+new_item+'</div>');
